@@ -1,3 +1,7 @@
+# Update
+
+Kybernes Tools is being archived infavor of moving to AlembicSensLabs, my new repository for modding all things Koei Tecmo related (Gust, Omega Force, Team Ninja, etc). AlembicSensLabs will be software coded only in C and Dart.
+
 # Kybernes Tools
 
 This repository will hold modding software I build to be used for PC Koei Tecmo, Omega Force, and Gust games. They're meant to be used with GokonSoftworks but some of them can be standalone such as Harklight, this repository will be updated periodically. As of Novemeber 27 2026 only Katsuki's Software, Steel Editor, Bubble Editor, Harklight, Wild Liberd, Kybernes Scanner, Festum Conversion are added but future Editors/Tools will be added here at later dates.
