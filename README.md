@@ -1,6 +1,6 @@
 # Update
 
-Kybernes Tools is being archived infavor of moving to AlembicSensLabs, my new repository for modding all things Koei Tecmo related (Gust, Omega Force, Team Ninja, etc). AlembicSensLabs will be software coded only in C and Dart.
+Kybernes Tools is being archived so that I may focus on AlembicSensLabs, my new repository for modding games by Gust and Team Ninja. AlembicSensLabs will be software coded only in C and Dart.
 
 # Kybernes Tools
 
